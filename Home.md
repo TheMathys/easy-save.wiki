@@ -1,6 +1,6 @@
-# **Bienvenue sur le Wiki EasySave !**
-## **Ce projet vous est présenté par:**
+# **Welcome to the EasySaves Wiki !**
+## **Staring:**
 * *Luca FARITIET - Scrum Master*
-* *Noa GALVEZ - Référent Débugueur*
-* *Mathys BESNARD - Référent Technique*
-* *Estéban BARILLOT- Référent Git*
+* *Noa GALVEZ - Lead Debugger*
+* *Mathys BESNARD - Lead Tech*
+* *Estéban BARILLOT- Lead Git*
